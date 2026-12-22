@@ -1,0 +1,6 @@
+{
+  "name": "Lush Launcher",
+  "description": "Premium Minecraft Java Edition launcher for Android with Sakura Blue theming, version and mod management, HUD & touch editors, screen recording, and performance tuning. Made by LoomingLush.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

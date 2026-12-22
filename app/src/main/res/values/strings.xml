@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Lush Launcher</string>
+    <string name="brand_title">LUSH LAUNCHER</string>
+    <string name="brand_creator">MADE BY LOOMINGLUSH</string>
+    <string name="brand_tagline">YOUR GAME. YOUR STYLE. YOUR PERFORMANCE.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_versions">Versions</string>
+    <string name="nav_mods">Explore</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_more">Hub</string>
+    <string name="record_notification_channel_name">Screen Recording</string>
+    <string name="record_notification_channel_desc">Active screen recording session controls for Lush Launcher</string>
+    <string name="record_notification_title">Lush Launcher Recording</string>
+    <string name="record_notification_text">Capturing gameplay screen…</string>
+    <string name="action_skip">Skip Intro</string>
+    <string name="action_play">PLAY</string>
+    <string name="action_install_play">INSTALL &amp; PLAY</string>
+    <string name="action_resume">RESUME</string>
+    <string name="action_repair">REPAIR</string>
+    <string name="action_downloading">DOWNLOADING</string>
+    <string name="action_installing">INSTALLING</string>
+    <string name="action_verifying">VERIFYING</string>
+</resources>
